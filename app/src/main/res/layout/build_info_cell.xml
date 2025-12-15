@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="19dp"
+        android:layout_marginTop="15dp"
+        android:text="username"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_buildName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="11dp"
+        android:text="Build Name"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_buildCell_username"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_username" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_weaponOne"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="19dp"
+        android:layout_marginBottom="12dp"
+        android:text="weapon one"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_buildCell_statsWeaponOne"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_statsWeaponOne"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginBottom="29dp"
+        android:text="stats weapon one"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_buildCell_weaponTwo"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_weaponTwo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginBottom="10dp"
+        android:text="weapon two"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_buildCell_statsWeaponTwo"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_statsWeaponTwo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="192dp"
+        android:text="stats weapon two"
+        app:layout_constraintEnd_toEndOf="@+id/tv_v_buildCell_spellOne"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_buildCell_spellOne"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_spellOne"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="25dp"
+        android:text="spell one"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_statsWeaponTwo" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_statsSpellOne"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="9dp"
+        android:text="stats spell one"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_spellOne" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_spellTwo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="19dp"
+        android:text="spell two"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_statsSpellOne" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_statsSpellTwo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="8dp"
+        android:text="stats spell two"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_buildCell_spellTwo"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_spellTwo" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_helmet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="21dp"
+        android:text="helmet"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_statsSpellTwo" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_chest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="14dp"
+        android:text="chest"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_helmet" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_pants"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginTop="14dp"
+        android:text="pants"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_chest" />
+
+    <TextView
+        android:id="@+id/tv_v_buildCell_statsArmor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="armor stats"
+        app:layout_constraintEnd_toEndOf="@+id/tv_v_buildCell_pants"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_buildCell_pants"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_buildCell_pants" />
+</androidx.constraintlayout.widget.ConstraintLayout>
